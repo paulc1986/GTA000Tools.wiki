@@ -34,3 +34,13 @@ You can still use the add-on in a blank scene to:
 - edit patterns and colours
 - inspect headlight and taillight patterns
 - prepare a configuration before linking a real model later
+
+## Updates
+The add-on can check the GitHub repository for a newer version from inside Blender.
+
+Use the `Updates` panel to:
+- check for updates manually
+- install the latest addon zip directly from GitHub
+- open the project repository
+
+If `Check for Updates on Startup` is enabled, the add-on can notify you when a newer version is available.

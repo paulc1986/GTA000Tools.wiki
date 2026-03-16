@@ -40,6 +40,7 @@ Main panels:
 - `Car Functions`
 - `Useful Tools`
 - `Simulation Preview`
+- `Updates`
 
 ## Recommended Reading Order
 If you are new to the add-on:

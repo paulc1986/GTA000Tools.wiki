@@ -67,3 +67,12 @@ If nothing appears:
 - confirm the extra objects are present
 - confirm they follow the naming or detection rules already used by the add-on
 - reopen the panel after the objects are in the scene if needed
+
+## Update Check Or Install Fails
+If the `Updates` panel reports a failed check or install:
+- confirm Blender can access the internet
+- confirm the GitHub repository is reachable
+- try `Check for Updates` again
+- restart Blender after a successful install so the new files load
+
+If an install succeeds but the old version still appears, restart Blender. The updated files are installed first, and the new version loads on restart.

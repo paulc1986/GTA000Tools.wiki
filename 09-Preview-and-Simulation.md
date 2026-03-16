@@ -79,6 +79,8 @@ The `Simulation Preview` panel shows the scale factor being used from the curren
 This is useful for checking whether the hidden/shown simulation is using the value you expect before you export.
 
 ## Useful Tools
+See also [[08-Useful-Tools|Useful Tools]].
+
 Use the separate `Useful Tools` panel for transform helpers that support preview work but are not part of the timeline controls.
 
 Available actions:

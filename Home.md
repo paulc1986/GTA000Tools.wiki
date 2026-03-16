@@ -14,17 +14,18 @@ This wiki is written for Blender users who want step-by-step instructions for th
 - preview siren behaviour inside Blender
 
 ## Start Here
-- [[01 Installation and Setup|Installation and Setup]]
-- [[02 Quick Start|Quick Start]]
-- [[03 Lightbar Configuration|Lightbar Configuration]]
-- [[04 Flash Patterns Library|Flash Patterns Library]]
-- [[05 Colours|Colours]]
-- [[06 Sirens|Sirens]]
-- [[07 Object and Bone Linking|Object and Bone Linking]]
-- [[08 Preview and Simulation|Preview and Simulation]]
-- [[09 Import and Export|Import and Export]]
-- [[10 Car Functions and Extras|Car Functions and Extras]]
-- [[11 Troubleshooting|Troubleshooting]]
+- [[01-Installation-and-Setup|Installation and Setup]]
+- [[02-Quick-Start|Quick Start]]
+- [[03-Lightbar-Configuration|Lightbar Configuration]]
+- [[04-Flash-Patterns-Library|Flash Patterns Library]]
+- [[05-Colours|Colours]]
+- [[06-Sirens|Sirens]]
+- [[07-Object-and-Bone-Linking|Object and Bone Linking]]
+- [[08-Useful-Tools|Useful Tools]]
+- [[09-Preview-and-Simulation|Preview and Simulation]]
+- [[10-Import-and-Export|Import and Export]]
+- [[11-Car-Functions-and-Extras|Car Functions and Extras]]
+- [[12-Troubleshooting|Troubleshooting]]
 
 ## Where To Find The Add-on In Blender
 Open the `3D Viewport` sidebar with `N` if it is hidden.
@@ -44,10 +45,11 @@ Main panels:
 
 ## Recommended Reading Order
 If you are new to the add-on:
-1. [[01 Installation and Setup|Installation and Setup]]
-2. [[02 Quick Start|Quick Start]]
-3. [[03 Lightbar Configuration|Lightbar Configuration]]
-4. [[06 Sirens|Sirens]]
-5. [[07 Object and Bone Linking|Object and Bone Linking]]
-6. [[08 Preview and Simulation|Preview and Simulation]]
-7. [[09 Import and Export|Import and Export]]
+1. [[01-Installation-and-Setup|Installation and Setup]]
+2. [[02-Quick-Start|Quick Start]]
+3. [[03-Lightbar-Configuration|Lightbar Configuration]]
+4. [[06-Sirens|Sirens]]
+5. [[07-Object-and-Bone-Linking|Object and Bone Linking]]
+6. [[08-Useful-Tools|Useful Tools]]
+7. [[09-Preview-and-Simulation|Preview and Simulation]]
+8. [[10-Import-and-Export|Import and Export]]

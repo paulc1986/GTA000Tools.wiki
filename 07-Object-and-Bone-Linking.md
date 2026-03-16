@@ -35,6 +35,18 @@ Use this to create or move the siren bone to the origin of another selected obje
 
 The add-on creates or updates the matching `sirenX` bone and parents the siren mesh to that bone.
 
+## Set Origin To Selected Object
+Use `Set Origin to Selected Object` from `Useful Tools` when the siren mesh needs to inherit the centred origin of a separate helper object.
+
+### Steps
+1. Make sure the siren mesh is already assigned.
+2. Select the helper object that has the origin you want to copy.
+3. Leave the helper object selected or active.
+4. Open `Useful Tools`.
+5. Click `Set Origin to Selected Object`.
+
+The add-on copies the helper object's origin onto the working siren mesh while keeping the visible siren geometry in the same world position.
+
 ## Mesh And Bone Fields
 The `Mesh` and `Bone` fields show the current linked object and bone names.
 

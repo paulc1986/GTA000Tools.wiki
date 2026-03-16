@@ -38,6 +38,7 @@ Main panels:
 - `Flash Patterns Library`
 - `Colours`
 - `Car Functions`
+- `Useful Tools`
 - `Simulation Preview`
 
 ## Recommended Reading Order

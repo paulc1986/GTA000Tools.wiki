@@ -12,8 +12,9 @@
 5. Open `Siren Actions` and add the required siren count.
 6. Configure each siren.
 7. Link each siren to its mesh and bone.
-8. Test the setup with the preview and simulation tools.
-9. Export `carcols.meta`.
+8. Use `Useful Tools` to set hidden or shown scale states, copy an origin from a helper object if needed, and reset transforms after testing.
+9. Test the setup with the preview and simulation tools.
+10. Export `carcols.meta`.
 
 ## Existing Setup From carcols.meta
 1. Open `Configuration Actions` in `Lightbar Configuration`.
@@ -22,7 +23,8 @@
 4. Use `Refresh Pattern Previews` if the swatches need to restart.
 5. Save any `Unsaved Pattern` entries you want to keep.
 6. If you have a model, link or auto-detect the siren meshes and bones.
-7. Export `carcols.meta` when finished.
+7. Use `Useful Tools` if you need to copy origins, set hidden or shown siren scale, or restore default transforms.
+8. Export `carcols.meta` when finished.
 
 ## Existing Blender-Side Configuration
 If you already saved a Blender-side configuration before:

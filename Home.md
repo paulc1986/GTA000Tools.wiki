@@ -14,17 +14,17 @@ This wiki is written for Blender users who want step-by-step instructions for th
 - preview siren behaviour inside Blender
 
 ## Start Here
-- [Installation and Setup](Installation-and-Setup.md)
-- [Quick Start](Quick-Start.md)
-- [Lightbar Configuration](Lightbar-Configuration.md)
-- [Flash Patterns Library](Flash-Patterns-Library.md)
-- [Colours](Colours.md)
-- [Sirens](Sirens.md)
-- [Object and Bone Linking](Object-and-Bone-Linking.md)
-- [Preview and Simulation](Preview-and-Simulation.md)
-- [Import and Export](Import-and-Export.md)
-- [Car Functions and Extras](Car-Functions-and-Extras.md)
-- [Troubleshooting](Troubleshooting.md)
+- [[Installation and Setup]]
+- [[Quick Start]]
+- [[Lightbar Configuration]]
+- [[Flash Patterns Library]]
+- [[Colours]]
+- [[Sirens]]
+- [[Object and Bone Linking]]
+- [[Preview and Simulation]]
+- [[Import and Export]]
+- [[Car Functions and Extras]]
+- [[Troubleshooting]]
 
 ## Where To Find The Add-on In Blender
 Open the `3D Viewport` sidebar with `N` if it is hidden.
@@ -42,10 +42,10 @@ Main panels:
 
 ## Recommended Reading Order
 If you are new to the add-on:
-1. [Installation and Setup](Installation-and-Setup.md)
-2. [Quick Start](Quick-Start.md)
-3. [Lightbar Configuration](Lightbar-Configuration.md)
-4. [Sirens](Sirens.md)
-5. [Object and Bone Linking](Object-and-Bone-Linking.md)
-6. [Preview and Simulation](Preview-and-Simulation.md)
-7. [Import and Export](Import-and-Export.md)
+1. [[Installation and Setup]]
+2. [[Quick Start]]
+3. [[Lightbar Configuration]]
+4. [[Sirens]]
+5. [[Object and Bone Linking]]
+6. [[Preview and Simulation]]
+7. [[Import and Export]]

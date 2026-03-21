@@ -12,6 +12,7 @@ This wiki is written for Blender users who want step-by-step instructions for th
 - configure up to 32 sirens
 - link sirens to meshes and bones
 - preview siren behaviour inside Blender
+- configure bonnet, boot, hinged door, and sliding door helpers
 
 ## Start Here
 - [[01-Installation-and-Setup|Installation and Setup]]
@@ -26,6 +27,7 @@ This wiki is written for Blender users who want step-by-step instructions for th
 - [[10-Import-and-Export|Import and Export]]
 - [[11-Car-Functions-and-Extras|Car Functions and Extras]]
 - [[12-Troubleshooting|Troubleshooting]]
+- [[13-Body-Openings|Body Openings]]
 
 ## Where To Find The Add-on In Blender
 Open the `3D Viewport` sidebar with `N` if it is hidden.
@@ -38,6 +40,7 @@ Main panels:
 - `Lightbar Configuration`
 - `Flash Patterns Library`
 - `Colours`
+- `Body Openings`
 - `Car Functions`
 - `Useful Tools`
 - `Simulation Preview`
@@ -53,3 +56,5 @@ If you are new to the add-on:
 6. [[08-Useful-Tools|Useful Tools]]
 7. [[09-Preview-and-Simulation|Preview and Simulation]]
 8. [[10-Import-and-Export|Import and Export]]
+9. [[13-Body-Openings|Body Openings]]
+

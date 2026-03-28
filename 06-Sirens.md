@@ -1,104 +1,49 @@
 # Sirens
 
-This page covers the `Non-ELS Sirens` section.
-
-## Siren List
-Each siren row can show:
-- a status icon
-- the siren name
-- a live preview swatch
-
-### Status Icons
-- `Light` means the siren has valid mesh and bone links
-- `Error` means something is missing
-
-Hover the error icon to see what is missing.
-
-### When The Icon Is Hidden
-If the siren's flash pattern is effectively `Off`, the status icon is hidden for that row.
-
-This keeps inactive sirens from showing an error or a linked-state icon when they are intentionally off.
-
-### List Preview Toggle
-The eye button in the `Non-ELS Sirens` header toggles the live preview swatches on or off in the siren list.
-
 ## Siren Actions
-Open `Siren Actions` to:
-- `Add 20 Sirens`
-- `Add 32 Sirens`
-- `Add 12 Additional (21-32)`
-- `Remove Sirens 21-32`
-- `Remove All Sirens`
-- `Swap Two Sirens`
+`Siren Actions` can be used to:
+- add sirens
+- remove sirens
+- add higher siren ranges
+- clear sirens
+- swap sirens
 
-## Configure A Flasher
-1. Select a siren from the list.
-2. Set `siren_type` to `Flasher`.
-3. Choose `Pattern`.
-4. Choose `Colour`.
-5. Enable or disable `Flash Preview`.
-6. Set `Direction`.
-7. Choose whether `sync_to_bpm` should stay enabled.
+## Filter Sirens
+The filter section is for the setup panel only.
 
-If the pattern does not exist in the library, the siren shows `Unsaved Pattern`.
+You can:
+- tick individual sirens
+- `Show All`
+- `Hide All`
+- show sirens by direction
 
-You can then:
-- use it as-is
-- click `Save to Library`
-- edit its custom bits
-- use `Repeat to 32`
-- use `Generate Opposite`
+These filters do not limit viewport timeline preview. `Preview All` still previews all configured sirens.
 
-## Configure A Rotator
-1. Select a siren.
-2. Set `siren_type` to `Rotator`.
-3. Choose the BPM-based speed mode.
-4. If needed, choose `CUSTOM` and enter your own percent.
-5. Set `Clockwise Rotation` on or off.
-6. Choose the colour.
-7. Check the preview swatch.
+## Shared Siren Preview Panel
+The preview panel shows filtered sirens only.
 
-## Direction
-The siren `Direction` field supports:
-- preset directions such as front, back, driver side, and passenger side
-- `Custom` direction values
+Important points:
+- previews only run while the preview section is expanded
+- `Start Preview` and `Stop Preview` control the shared preview animation
+- the preview panel respects `Show All Flash Previews`
 
-If the siren already has a linked bone, changing the direction also updates the linked bone direction.
+## Per-siren Setup Panels
+Each visible siren gets its own expandable setup block.
 
-## Other Configurations
-Expand `Other Configurations` to edit advanced siren values such as:
-- `flash`
-- `light`
-- `spot_light`
-- `cast_shadows`
-- `light_group`
-- `start_delay`
-- `light_speed`
-- `light_multiples`
-- corona settings
-- light intensity settings
+The header summary shows one of these states:
+- colour swatch when configured
+- `Off` when the pattern is off
+- `Setup Incomplete` when required data is missing
 
-## Swap Two Sirens
-Use `Swap Two Sirens` when two sirens are correctly placed in the scene, but the siren numbers are assigned to the wrong physical lights.
+## Siren Types
+`Flasher` is the normal mode.
 
-### Requirements
-Both sirens must already have:
-- a linked mesh
-- a linked bone
+`Rotator` is available when `Alpha Features > Rotators` is enabled in Preferences.
 
-### What It Swaps
-The swap changes the scene-side assignment by swapping:
-- the mesh names
-- the bone names
-- linked child bone references
-
-The siren configuration rows themselves stay in place.
-
-### Typical Use
-1. Open `Siren Actions`.
-2. Click `Swap Two Sirens`.
-3. Choose the first siren.
-4. Choose the second siren.
-5. Confirm the swap.
-
-After the swap, the physical sirens in the scene trade siren numbers, while the configuration values in the siren list stay with their original slots.
+## Typical Siren Fields
+- pattern
+- colour
+- direction
+- sync to BPM
+- siren type
+- advanced settings when relevant

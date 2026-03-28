@@ -1,48 +1,48 @@
-# Car Functions and Extras
+# Vehicle Tools
 
-This page covers the `Car Functions` panel.
+The `Vehicle` group contains the scene-side vehicle helpers.
 
-## Vehicle Lights
-The `Vehicle Lights` box lets you simulate common vehicle lighting states in the scene.
+## Lighting
+Use this to simulate simple vehicle lighting states in the viewport.
 
 Available toggles:
-- `Headlights`
-- `Taillights`
-- `Left Indicator`
-- `Right Indicator`
-- `Extra Lights`
+- headlights
+- taillights
+- left indicator
+- right indicator
+- extra lights
 
-## How The Light Simulation Works
-### Headlights And Taillights
-When enabled, the add-on uses the current lightbar headlight and taillight flash patterns.
-
-That means the simulated vehicle lights follow:
-- the selected left and right headlight patterns
-- the selected left and right taillight patterns
-- the current BPM timing
-
-### Indicators
-Indicators blink automatically using a turn-signal style cadence.
-
-### Extra Lights
-`Extra Lights` toggles scene objects that match the extra-light detection rules used by the add-on.
-
-## Apply And Reset Buttons
-The panel includes:
+Use:
 - `Apply Light Simulation`
 - `Reset Light Simulation`
 
-These are useful if you want to force the scene lights back into a known state.
+## Light ID's
+This section uses Sollumz-style polygon Light IDs.
 
-## Extras
-The `Extras` box controls GTA-style extras detected in the scene.
+Requirements:
+- `Edit Mode`
+- `Face Select`
 
-### What Appears Here
-Only extras that the add-on detects in the current scene are listed.
+Main actions:
+- choose a Light ID target
+- `Set Light ID`
+- `Select Light ID`
 
-### Available Actions
+The selected face readout shows which Light ID is currently assigned to the active face selection.
+
+## Wheel Preview
+This section uses Sollumz `Preview Wheel Instances`.
+
+Main actions:
+- `Preview Wheel Instances`
+- `Clear Wheel Preview`
+
+If Sollumz is not installed or not enabled, this workflow will not be available.
+
+## Extra's
+The extras panel lets you show or hide scene extras.
+
+Main actions:
 - `Show All`
 - `Hide All`
-- per-extra `Show` or `Hide`
-
-This gives you a quick way to test or compare different extra combinations while working on the vehicle.
+- show or hide each detected extra individually

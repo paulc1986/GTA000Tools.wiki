@@ -1,38 +1,32 @@
 # Quick Start
 
-## New Setup From Scratch
-1. Open `Lightbar Configuration`.
-2. Set:
-   - `vehicle_name`
-   - `siren_id`
-   - `BPM`
-   - `Scale Factor`
-3. Open `Flash Patterns Library` and confirm the patterns you need exist.
-4. Open `Colours` and confirm the colours you need exist.
-5. Open `Siren Actions` and add the required siren count.
-6. Configure each siren.
-7. Link each siren to its mesh and bone.
-8. Use `Useful Tools` to set hidden or shown scale states, copy an origin from a helper object if needed, and reset transforms after testing.
-9. Test the setup with the preview and simulation tools.
-10. Export `carcols.meta`.
+## Build A Lightbar From Scratch
+1. Open `General > Lightbar Setup`.
+2. Set `vehicle_name`, `siren_id`, `BPM`, and `Scale Factor`.
+3. Choose headlight and taillight patterns if needed.
+4. Add sirens from `Siren Actions`.
+5. Configure each siren.
+6. Link each siren to the correct mesh and bone.
+7. Use `Simulation` to preview the active siren or all sirens.
+8. Export `carcols.meta`.
 
-## Existing Setup From carcols.meta
-1. Open `Configuration Actions` in `Lightbar Configuration`.
-2. Click `Import carcols.meta`.
-3. Check the imported values.
-4. Use `Refresh Pattern Previews` if the swatches need to restart.
-5. Save any `Unsaved Pattern` entries you want to keep.
-6. If you have a model, link or auto-detect the siren meshes and bones.
-7. Use `Useful Tools` if you need to copy origins, set hidden or shown siren scale, or restore default transforms.
-8. Export `carcols.meta` when finished.
+## Start From An Existing carcols.meta
+1. Import the vehicle model if needed.
+2. Import the `carcols.meta` file.
+3. Review vehicle settings in `Lightbar Setup`.
+4. Review headlight and taillight patterns.
+5. Review sirens and fix any missing links.
+6. Preview the result and export when finished.
 
-## Existing Blender-Side Configuration
-If you already saved a Blender-side configuration before:
-1. Use the `Saved` dropdown.
-2. Click the load button beside it.
-3. Continue editing.
+## Use The Asset Library
+1. Add asset library roots in Preferences.
+2. Open `Asset Library > Asset's`.
+3. Search, filter, and choose a view mode.
+4. `Append`, `Link`, or select an asset.
+5. Open `Asset Details` to inspect metadata or change library overrides.
 
-If you want to keep the current setup as a reusable Blender-side profile:
-1. Set `config_name`.
-2. Open `Configuration Actions`.
-3. Click `Save Configuration`.
+## Use Vehicle Tools
+1. Open `Vehicle > Lighting` to simulate simple vehicle lights.
+2. Open `Vehicle > Body Openings` for doors, bonnet, and boot.
+3. Open `Vehicle > Light ID's` in `Edit Mode > Face Select` to assign polygon IDs.
+4. Open `Vehicle > Wheel Preview` if Sollumz is installed.

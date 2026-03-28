@@ -1,66 +1,24 @@
 # Flash Patterns Library
 
-This panel manages the reusable flash pattern library.
+Use this page for reusable flash patterns.
 
-## What A Pattern Contains
-Each pattern stores:
-- `name`
-- `bits`: the 32-bit on/off sequence
-- `Sequencer`: the numeric value used by the game
+## What A Pattern Stores
+- pattern name
+- 32-bit flash string
+- sequencer value
+- duplicate policy
+- visibility mode
 
-The `bits` and `Sequencer` fields stay linked:
-- changing `bits` updates `Sequencer`
-- changing `Sequencer` updates `bits`
+## Main Actions
+- add a new pattern
+- duplicate the active pattern
+- remove the active pattern
+- repeat a shorter pattern to 32 bits
+- build the opposite pattern
+- import a pattern library JSON file
+- export a pattern library JSON file
 
-## Add A Pattern
-1. Click `+`.
-2. Select the new entry in the list.
-3. Set the pattern name.
-4. Enter the bit string or the sequencer value.
-5. If needed, use `Repeat to 32`.
+## Imported Patterns
+If a siren uses a pattern that does not already exist in the library, it appears as `Unsaved Pattern` in the siren setup.
 
-## Duplicate A Pattern
-1. Select an existing pattern.
-2. Click the duplicate button.
-3. Rename the copy if needed.
-
-## Remove A Pattern
-1. Select the pattern.
-2. Click `-`.
-
-## Repeat A Short Pattern To 32 Bits
-If you only know part of the pattern:
-1. Enter the shorter bit string.
-2. Click `Repeat to 32`.
-3. The add-on repeats the sequence until it reaches 32 bits.
-
-## Generate The Opposite Pattern
-Use `Opposite Pattern` to invert the bit sequence.
-
-Example:
-- `0101` becomes `1010`
-
-## Duplicate Name Warnings
-If two patterns share the same name, the list shows a warning or info state.
-
-When a duplicate is selected, you can:
-- `Keep Both`
-- `Keep Selected Only`
-- `Warn Again`
-
-Use this if you intentionally want two patterns with the same display name.
-
-## Pattern Library File
-The panel includes a `Pattern Library File` path.
-
-Use it to:
-- `Export Library` to JSON
-- `Import Library` from JSON
-
-This is separate from `carcols.meta` export.
-
-## Unsaved Pattern From Imported carcols
-If an imported siren pattern does not already exist in the library:
-- the siren will show `Unsaved Pattern`
-- the pattern remains usable on that siren
-- you can click `Save to Library` from the siren settings to store it permanently
+Use `Save Pattern to Library` from the siren controls to keep it as a reusable library entry.

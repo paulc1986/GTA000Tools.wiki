@@ -2,7 +2,7 @@
 
 GTA 000 Tools includes an integrated grouped asset library. It does not need a separate add-on.
 
-## Asset's Panel
+## Assets Panel
 Use this panel to browse and place assets.
 
 Main features:

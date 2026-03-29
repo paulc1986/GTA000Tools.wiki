@@ -7,7 +7,7 @@
 4. Add sirens from `Siren Actions`.
 5. Configure each siren.
 6. Link each siren to the correct mesh and bone.
-7. Use `Simulation` to preview the active siren or all sirens.
+7. Use `Lightbar Simulation` to preview the active siren or all sirens.
 8. Export `carcols.meta`.
 
 ## Start From An Existing carcols.meta
@@ -20,7 +20,7 @@
 
 ## Use The Asset Library
 1. Add asset library roots in Preferences.
-2. Open `Asset Library > Asset's`.
+2. Open `Asset Library > Assets`.
 3. Search, filter, and choose a view mode.
 4. `Append`, `Link`, or select an asset.
 5. Open `Asset Details` to inspect metadata or change library overrides.
@@ -28,5 +28,5 @@
 ## Use Vehicle Tools
 1. Open `Vehicle > Lighting` to simulate simple vehicle lights.
 2. Open `Vehicle > Body Openings` for doors, bonnet, and boot.
-3. Open `Vehicle > Light ID's` in `Edit Mode > Face Select` to assign polygon IDs.
+3. Open `Vehicle > Light IDs` in `Edit Mode > Face Select` to assign polygon IDs.
 4. Open `Vehicle > Wheel Preview` if Sollumz is installed.

@@ -16,7 +16,7 @@ Use:
 - `Apply Light Simulation`
 - `Reset Light Simulation`
 
-## Light ID's
+## Light IDs
 This section uses Sollumz-style polygon Light IDs.
 
 Requirements:
@@ -39,7 +39,7 @@ Main actions:
 
 If Sollumz is not installed or not enabled, this workflow will not be available.
 
-## Extra's
+## Extras
 The extras panel lets you show or hide scene extras.
 
 Main actions:

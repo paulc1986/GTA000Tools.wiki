@@ -7,25 +7,25 @@ This wiki explains the current `GTA 000 Tools` workflow in plain language.
 - `carcols.meta` import and export
 - flash pattern and colour libraries
 - siren linking and preview tools
-- vehicle helpers such as body openings, extras, lighting, Light ID's, and wheel preview
+- vehicle helpers such as body openings, extras, lighting, Light IDs, and wheel preview
 - grouped asset library browsing and metadata management
 - updates and integrated path management
 
 ## Current Panel Layout
 ### General
 - Lightbar Setup
-- Simulation
+- Lightbar Simulation
 - Useful Tools
 
 ### Vehicle
 - Body Openings
-- Extra's
+- Extras
 - Lighting
-- Light ID's
+- Light IDs
 - Wheel Preview
 
 ### Asset Library
-- Asset's
+- Assets
 - Asset Details
 
 ### Config Libraries
